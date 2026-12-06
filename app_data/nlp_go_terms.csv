@@ -1,0 +1,573 @@
+term,cancer_count,normal_count,cancer_pct,normal_pct,log_odds
+cell division,404,0,7.0371,0.0,9.8249
+dna repair,402,0,7.0023,0.0,9.8178
+positive regulation of cell population proliferation,299,0,5.2082,0.0,9.392
+negative regulation of cell population proliferation,257,0,4.4766,0.0,9.1744
+regulation of cell cycle,208,0,3.6231,0.0,8.8705
+angiogenesis,165,0,2.8741,0.0,8.5382
+wnt signaling pathway,150,0,2.6128,0.0,8.4016
+positive regulation of mapk cascade,139,0,2.4212,0.0,8.2924
+positive regulation of canonical nf-kappab signal transduction,131,0,2.2818,0.0,8.2075
+positive regulation of phosphatidylinositol 3-kinase/protein kinase b signal transduction,131,0,2.2818,0.0,8.2075
+cell surface receptor protein tyrosine kinase signaling pathway,105,0,1.8289,0.0,7.8911
+cell population proliferation,103,0,1.7941,0.0,7.8636
+regulation of cell population proliferation,97,0,1.6896,0.0,7.7779
+mitotic cell cycle,92,0,1.6025,0.0,7.7023
+mapk cascade,91,0,1.5851,0.0,7.6867
+negative regulation of canonical wnt signaling pathway,82,0,1.4283,0.0,7.5382
+positive regulation of canonical wnt signaling pathway,76,0,1.3238,0.0,7.4299
+positive regulation of angiogenesis,75,0,1.3064,0.0,7.4111
+g1/s transition of mitotic cell cycle,64,0,1.1148,0.0,7.1855
+canonical wnt signaling pathway,62,0,1.08,0.0,7.1404
+positive regulation of nf-kappab transcription factor activity,61,0,1.0625,0.0,7.1173
+cellular response to tumor necrosis factor,61,0,1.0625,0.0,7.1173
+negative regulation of transforming growth factor beta receptor signaling pathway,58,0,1.0103,0.0,7.0458
+negative regulation of canonical nf-kappab signal transduction,58,0,1.0103,0.0,7.0458
+transforming growth factor beta receptor signaling pathway,58,0,1.0103,0.0,7.0458
+negative regulation of angiogenesis,54,0,0.9406,0.0,6.9445
+regulation of mitotic cell cycle,52,0,0.9058,0.0,6.8911
+phosphatidylinositol 3-kinase/protein kinase b signal transduction,52,0,0.9058,0.0,6.8911
+positive regulation of dna repair,49,0,0.8535,0.0,6.807
+positive regulation of tumor necrosis factor production,49,0,0.8535,0.0,6.807
+epidermal growth factor receptor signaling pathway,48,0,0.8361,0.0,6.7779
+meiotic cell cycle,45,0,0.7838,0.0,6.6867
+regulation of g1/s transition of mitotic cell cycle,45,0,0.7838,0.0,6.6867
+g2/m transition of mitotic cell cycle,45,0,0.7838,0.0,6.6867
+regulation of dna repair,43,0,0.749,0.0,6.6226
+negative regulation of phosphatidylinositol 3-kinase/protein kinase b signal transduction,43,0,0.749,0.0,6.6226
+positive regulation of endothelial cell proliferation,43,0,0.749,0.0,6.6226
+fibroblast growth factor receptor signaling pathway,42,0,0.7316,0.0,6.5894
+negative regulation of wnt signaling pathway,42,0,0.7316,0.0,6.5894
+cellular response to transforming growth factor beta stimulus,41,0,0.7142,0.0,6.5555
+cellular response to epidermal growth factor stimulus,40,0,0.6967,0.0,6.5207
+"dna damage response, signal transduction by p53 class mediator",39,0,0.6793,0.0,6.4851
+positive regulation of epithelial cell proliferation,39,0,0.6793,0.0,6.4851
+negative regulation of cell cycle,38,0,0.6619,0.0,6.4486
+positive regulation of mirna transcription,37,0,0.6445,0.0,6.4111
+regulation of signal transduction by p53 class mediator,37,0,0.6445,0.0,6.4111
+stem cell proliferation,37,0,0.6445,0.0,6.4111
+tumor necrosis factor-mediated signaling pathway,36,0,0.6271,0.0,6.3726
+protein autophosphorylation,110,2,1.916,0.0156,6.3726
+positive regulation of fibroblast proliferation,36,0,0.6271,0.0,6.3726
+positive regulation of cell division,36,0,0.6271,0.0,6.3726
+positive regulation of non-canonical nf-kappab signal transduction,35,0,0.6096,0.0,6.3331
+negative regulation of epithelial cell proliferation,35,0,0.6096,0.0,6.3331
+cellular response to growth factor stimulus,35,0,0.6096,0.0,6.3331
+positive regulation of g1/s transition of mitotic cell cycle,34,0,0.5922,0.0,6.2924
+epithelial cell proliferation,33,0,0.5748,0.0,6.2506
+positive regulation of blood vessel endothelial cell migration,32,0,0.5574,0.0,6.2075
+negative regulation of g1/s transition of mitotic cell cycle,32,0,0.5574,0.0,6.2075
+positive regulation of smooth muscle cell proliferation,32,0,0.5574,0.0,6.2075
+fibroblast proliferation,31,0,0.54,0.0,6.1632
+negative regulation of nf-kappab transcription factor activity,31,0,0.54,0.0,6.1632
+negative regulation of tumor necrosis factor production,30,0,0.5226,0.0,6.1173
+negative regulation of mapk cascade,30,0,0.5226,0.0,6.1173
+positive regulation of t cell differentiation,29,0,0.5051,0.0,6.07
+positive regulation of wnt signaling pathway,28,0,0.4877,0.0,6.0211
+positive regulation of t cell proliferation,28,0,0.4877,0.0,6.0211
+positive regulation of protein localization to nucleus,28,0,0.4877,0.0,6.0211
+insulin-like growth factor receptor signaling pathway,27,0,0.4703,0.0,5.9705
+intrinsic apoptotic signaling pathway in response to dna damage by p53 class mediator,27,0,0.4703,0.0,5.9705
+vascular endothelial growth factor receptor signaling pathway,27,0,0.4703,0.0,5.9705
+positive regulation of mitotic cell cycle,27,0,0.4703,0.0,5.9705
+positive regulation of vascular associated smooth muscle cell proliferation,27,0,0.4703,0.0,5.9705
+regulation of nucleotide-excision repair,26,0,0.4529,0.0,5.918
+b cell receptor signaling pathway,25,0,0.4355,0.0,5.8636
+negative regulation of extrinsic apoptotic signaling pathway in absence of ligand,25,0,0.4355,0.0,5.8636
+canonical nf-kappab signal transduction,25,0,0.4355,0.0,5.8636
+cellular response to nerve growth factor stimulus,25,0,0.4355,0.0,5.8636
+protein phosphorylation,226,8,3.9366,0.0622,5.8198
+positive regulation of endothelial cell migration,43,1,0.749,0.0078,5.6226
+positive regulation of stem cell population maintenance,43,1,0.749,0.0078,5.6226
+protein k6-linked ubiquitination,62,2,1.08,0.0156,5.5555
+peptidyl-serine phosphorylation,40,1,0.6967,0.0078,5.5207
+cellular response to retinoic acid,40,1,0.6967,0.0078,5.5207
+positive regulation of erk1 and erk2 cascade,99,4,1.7244,0.0311,5.4851
+positive regulation of cell differentiation,39,1,0.6793,0.0078,5.4851
+positive regulation of neuron apoptotic process,38,1,0.6619,0.0078,5.4486
+peptidyl-tyrosine phosphorylation,38,1,0.6619,0.0078,5.4486
+dna recombination,111,5,1.9335,0.0389,5.3855
+positive regulation of epithelial to mesenchymal transition,35,1,0.6096,0.0078,5.3331
+erk1 and erk2 cascade,31,1,0.54,0.0078,5.1632
+regulation of mitotic metaphase/anaphase transition,31,1,0.54,0.0078,5.1632
+cellular response to interleukin-1,31,1,0.54,0.0078,5.1632
+positive regulation of jnk cascade,60,3,1.0451,0.0233,5.0939
+t cell costimulation,27,1,0.4703,0.0078,4.9705
+cell fate commitment,27,1,0.4703,0.0078,4.9705
+chondrocyte differentiation,26,1,0.4529,0.0078,4.918
+intrinsic apoptotic signaling pathway in response to dna damage,38,2,0.6619,0.0156,4.8636
+anaphase-promoting complex-dependent catabolic process,24,1,0.418,0.0078,4.807
+thymus development,35,2,0.6096,0.0156,4.7481
+negative regulation of erk1 and erk2 cascade,45,3,0.7838,0.0233,4.6867
+positive regulation of double-strand break repair via homologous recombination,33,2,0.5748,0.0156,4.6657
+cellular senescence,43,3,0.749,0.0233,4.6226
+negative regulation of cell differentiation,31,2,0.54,0.0156,4.5782
+mitotic g2 dna damage checkpoint signaling,30,2,0.5226,0.0156,4.5324
+negative regulation of cell growth,69,6,1.2019,0.0467,4.4851
+negative regulation of extrinsic apoptotic signaling pathway,27,2,0.4703,0.0156,4.3855
+positive regulation of interleukin-8 production,27,2,0.4703,0.0156,4.3855
+negative regulation of osteoblast differentiation,25,2,0.4355,0.0156,4.2786
+cytokine-mediated signaling pathway,50,5,0.8709,0.0389,4.2506
+positive regulation of cytokine production,24,2,0.418,0.0156,4.222
+bmp signaling pathway,31,3,0.54,0.0233,4.1632
+cellular response to uv,39,4,0.6793,0.0311,4.1632
+osteoclast differentiation,23,2,0.4006,0.0156,4.1632
+vasculogenesis,31,3,0.54,0.0233,4.1632
+apoptotic signaling pathway,45,5,0.7838,0.0389,4.1018
+cellular response to lipopolysaccharide,68,8,1.1845,0.0622,4.1018
+protein autoubiquitination,83,10,1.4457,0.0778,4.096
+odontogenesis of dentin-containing tooth,29,3,0.5051,0.0233,4.07
+positive regulation of myoblast differentiation,29,3,0.5051,0.0233,4.07
+cellular response to virus,29,3,0.5051,0.0233,4.07
+mitotic spindle assembly checkpoint signaling,28,3,0.4877,0.0233,4.0211
+t cell activation,34,4,0.5922,0.0311,3.9705
+positive regulation of double-strand break repair,34,4,0.5922,0.0311,3.9705
+positive regulation of protein phosphorylation,40,5,0.6967,0.0389,3.9357
+t cell differentiation in thymus,26,3,0.4529,0.0233,3.918
+response to lipopolysaccharide,53,7,0.9232,0.0544,3.918
+jnk cascade,39,5,0.6793,0.0389,3.9001
+positive regulation of gene expression,212,31,3.6927,0.2411,3.8979
+cellular response to ionizing radiation,32,4,0.5574,0.0311,3.8856
+positive regulation of cell adhesion,31,4,0.54,0.0311,3.8412
+rhythmic process,101,15,1.7593,0.1167,3.8356
+positive regulation of interleukin-6 production,37,5,0.6445,0.0389,3.8261
+insulin receptor signaling pathway,49,7,0.8535,0.0544,3.807
+type i interferon-mediated signaling pathway,24,3,0.418,0.0233,3.807
+endothelial cell migration,24,3,0.418,0.0233,3.807
+cellular response to glucose stimulus,30,4,0.5226,0.0311,3.7954
+wound healing,36,5,0.6271,0.0389,3.7876
+negative regulation of apoptotic process,278,45,4.8424,0.35,3.7637
+positive regulation of neuron differentiation,29,4,0.5051,0.0311,3.7481
+protein k11-linked ubiquitination,23,3,0.4006,0.0233,3.7481
+response to ionizing radiation,29,4,0.5051,0.0311,3.7481
+cellular response to hydrogen peroxide,40,6,0.6967,0.0467,3.7134
+regulation of embryonic development,28,4,0.4877,0.0311,3.6992
+intrinsic apoptotic signaling pathway,28,4,0.4877,0.0311,3.6992
+double-strand break repair via homologous recombination,149,25,2.5954,0.1944,3.6915
+t cell differentiation,22,3,0.3832,0.0233,3.6867
+lung alveolus development,22,3,0.3832,0.0233,3.6867
+intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress,22,3,0.3832,0.0233,3.6867
+humoral immune response,22,3,0.3832,0.0233,3.6867
+positive regulation of osteoblast differentiation,38,6,0.6619,0.0467,3.6412
+negative regulation of gene expression,118,21,2.0554,0.1633,3.5985
+positive regulation of protein import into nucleus,31,5,0.54,0.0389,3.5782
+extrinsic apoptotic signaling pathway,31,5,0.54,0.0389,3.5782
+keratinocyte differentiation,31,5,0.54,0.0389,3.5782
+positive regulation of fat cell differentiation,25,4,0.4355,0.0311,3.5417
+response to ischemia,30,5,0.5226,0.0389,3.5324
+b cell differentiation,39,7,0.6793,0.0544,3.4851
+positive regulation of autophagy,48,9,0.8361,0.07,3.4559
+male gonad development,52,10,0.9058,0.0778,3.4316
+positive regulation of proteasomal ubiquitin-dependent protein catabolic process,47,9,0.8187,0.07,3.4262
+positive regulation of erythrocyte differentiation,23,4,0.4006,0.0311,3.4262
+epithelial to mesenchymal transition,32,6,0.5574,0.0467,3.4002
+ephrin receptor signaling pathway,32,6,0.5574,0.0467,3.4002
+neuron apoptotic process,46,9,0.8013,0.07,3.3958
+positive regulation of protein-containing complex assembly,27,5,0.4703,0.0389,3.3855
+outflow tract morphogenesis,22,4,0.3832,0.0311,3.3648
+positive regulation of type ii interferon production,22,4,0.3832,0.0311,3.3648
+blood vessel development,22,4,0.3832,0.0311,3.3648
+cellular response to xenobiotic stimulus,31,6,0.54,0.0467,3.3558
+establishment of cell polarity,26,5,0.4529,0.0389,3.3331
+negative regulation of cell migration,75,16,1.3064,0.1244,3.3236
+regulation of cell migration,57,12,0.9929,0.0933,3.3207
+t cell receptor signaling pathway,57,12,0.9929,0.0933,3.3207
+somatic stem cell population maintenance,39,8,0.6793,0.0622,3.3152
+protein k63-linked ubiquitination,30,6,0.5226,0.0467,3.31
+heart morphogenesis,21,4,0.3658,0.0311,3.3007
+heart looping,21,4,0.3658,0.0311,3.3007
+regulation of inflammatory response,43,9,0.749,0.07,3.3007
+blood vessel remodeling,21,4,0.3658,0.0311,3.3007
+dna damage checkpoint signaling,34,7,0.5922,0.0544,3.2924
+negative regulation of cold-induced thermogenesis,25,5,0.4355,0.0389,3.2786
+positive regulation of telomere maintenance,25,5,0.4355,0.0389,3.2786
+regulation of circadian rhythm,38,8,0.6619,0.0622,3.2786
+positive regulation of stress fiber assembly,29,6,0.5051,0.0467,3.2627
+cellular response to mechanical stimulus,37,8,0.6445,0.0622,3.2412
+protein localization to nucleus,24,5,0.418,0.0389,3.222
+ovarian follicle development,24,5,0.418,0.0389,3.222
+positive regulation of cell migration,139,33,2.4212,0.2566,3.205
+lung development,40,9,0.6967,0.07,3.1988
+anatomical structure morphogenesis,44,10,0.7664,0.0778,3.1956
+regulation of cell growth,44,10,0.7664,0.0778,3.1956
+cellular response to hypoxia,64,15,1.1148,0.1167,3.1855
+mitotic spindle assembly,31,7,0.54,0.0544,3.1632
+stem cell population maintenance,23,5,0.4006,0.0389,3.1632
+regulation of cytokine production,27,6,0.4703,0.0467,3.1632
+negative regulation of insulin receptor signaling pathway,27,6,0.4703,0.0467,3.1632
+positive regulation of apoptotic process,151,38,2.6302,0.2955,3.1257
+response to uv,30,7,0.5226,0.0544,3.1173
+replication fork processing,26,6,0.4529,0.0467,3.1107
+negative regulation of neuron apoptotic process,68,17,1.1845,0.1322,3.1018
+cartilage development,22,5,0.3832,0.0389,3.1018
+spindle assembly,22,5,0.3832,0.0389,3.1018
+double-strand break repair,60,15,1.0451,0.1167,3.0939
+kidney development,52,13,0.9058,0.1011,3.0837
+response to wounding,33,8,0.5748,0.0622,3.0807
+positive regulation of inflammatory response,33,8,0.5748,0.0622,3.0807
+chromosome segregation,63,16,1.0974,0.1244,3.0757
+positive regulation of protein ubiquitination,44,11,0.7664,0.0855,3.07
+response to estradiol,40,10,0.6967,0.0778,3.0613
+inflammatory response,125,33,2.1773,0.2566,3.053
+negative regulation of bmp signaling pathway,21,5,0.3658,0.0389,3.0376
+mitotic sister chromatid segregation,21,5,0.3658,0.0389,3.0376
+response to estrogen,21,5,0.3658,0.0389,3.0376
+cellular response to nutrient levels,21,5,0.3658,0.0389,3.0376
+regulation of apoptotic process,114,31,1.9857,0.2411,3.0086
+positive regulation of dna-templated transcription,408,113,7.1068,0.8788,3.0062
+regulation of synaptic plasticity,24,6,0.418,0.0467,2.9997
+establishment of mitotic spindle orientation,24,6,0.418,0.0467,2.9997
+cellular response to reactive oxygen species,20,5,0.3484,0.0389,2.9705
+response to peptide hormone,20,5,0.3484,0.0389,2.9705
+regulation of dna replication,27,7,0.4703,0.0544,2.9705
+oogenesis,20,5,0.3484,0.0389,2.9705
+embryonic organ development,20,5,0.3484,0.0389,2.9705
+protein k48-linked ubiquitination,48,13,0.8361,0.1011,2.9705
+positive regulation of dna replication,20,5,0.3484,0.0389,2.9705
+negative regulation of inflammatory response,40,11,0.6967,0.0855,2.9357
+transcription by rna polymerase ii,104,30,1.8115,0.2333,2.9232
+dna damage response,204,60,3.5534,0.4666,2.9119
+substrate adhesion-dependent cell spreading,29,8,0.5051,0.0622,2.9001
+stem cell differentiation,22,6,0.3832,0.0467,2.8794
+cellular response to amino acid stimulus,35,10,0.6096,0.0778,2.8736
+neuron migration,48,14,0.8361,0.1089,2.871
+regulation of cytokinesis,25,7,0.4355,0.0544,2.8636
+double-strand break repair via nonhomologous end joining,25,7,0.4355,0.0544,2.8636
+regulation of actin cytoskeleton organization,54,16,0.9406,0.1244,2.8571
+anterior/posterior pattern specification,28,8,0.4877,0.0622,2.8512
+phagocytosis,31,9,0.54,0.07,2.8412
+hemopoiesis,31,9,0.54,0.07,2.8412
+ras protein signal transduction,40,12,0.6967,0.0933,2.8203
+embryonic digit morphogenesis,21,6,0.3658,0.0467,2.8152
+negative regulation of protein catabolic process,21,6,0.3658,0.0467,2.8152
+phospholipase c-activating g protein-coupled receptor signaling pathway,24,7,0.418,0.0544,2.807
+roof of mouth development,27,8,0.4703,0.0622,2.8006
+protein destabilization,30,9,0.5226,0.07,2.7954
+positive regulation of cell growth,54,17,0.9406,0.1322,2.7746
+cell migration,136,44,2.3689,0.3422,2.7693
+cellular response to heat,26,8,0.4529,0.0622,2.7481
+liver development,35,11,0.6096,0.0855,2.7481
+response to retinoic acid,20,6,0.3484,0.0467,2.7481
+animal organ morphogenesis,32,10,0.5574,0.0778,2.7481
+intracellular signal transduction,259,87,4.5114,0.6766,2.7261
+response to xenobiotic stimulus,96,32,1.6722,0.2489,2.7187
+positive regulation of protein catabolic process,40,13,0.6967,0.1011,2.7134
+positive regulation of cytosolic calcium ion concentration,28,9,0.4877,0.07,2.6992
+neuron differentiation,57,19,0.9929,0.1478,2.6992
+negative regulation of proteasomal ubiquitin-dependent protein catabolic process,25,8,0.4355,0.0622,2.6937
+positive regulation of substrate adhesion-dependent cell spreading,22,7,0.3832,0.0544,2.6867
+positive regulation of epithelial cell migration,19,6,0.331,0.0467,2.6777
+spleen development,19,6,0.331,0.0467,2.6777
+receptor internalization,19,6,0.331,0.0467,2.6777
+positive regulation of bone mineralization,19,6,0.331,0.0467,2.6777
+neural tube closure,36,12,0.6271,0.0933,2.6722
+positive regulation of transcription by rna polymerase ii,496,174,8.6396,1.3532,2.669
+cellular response to insulin stimulus,50,17,0.8709,0.1322,2.6657
+multicellular organism growth,55,19,0.958,0.1478,2.6486
+nucleotide-excision repair,27,9,0.4703,0.07,2.6486
+mrna transcription by rna polymerase ii,24,8,0.418,0.0622,2.6371
+cell-cell signaling,57,20,0.9929,0.1555,2.6288
+neuron development,21,7,0.3658,0.0544,2.6226
+apoptotic process,348,126,6.0617,0.9799,2.6216
+positive regulation of torc1 signaling,29,10,0.5051,0.0778,2.6106
+cellular response to glucose starvation,26,9,0.4529,0.07,2.5961
+positive regulation of protein localization to plasma membrane,26,9,0.4529,0.07,2.5961
+fat cell differentiation,34,12,0.5922,0.0933,2.592
+positive regulation of neuron projection development,50,18,0.8709,0.14,2.5877
+"negative regulation of gene expression, epigenetic",23,8,0.4006,0.0622,2.5782
+neurogenesis,39,14,0.6793,0.1089,2.5782
+circadian rhythm,31,11,0.54,0.0855,2.5782
+cell-matrix adhesion,39,14,0.6793,0.1089,2.5782
+negative regulation of protein ubiquitination,31,11,0.54,0.0855,2.5782
+circadian regulation of gene expression,36,13,0.6271,0.1011,2.5653
+osteoblast differentiation,59,22,1.0277,0.1711,2.5465
+response to cytokine,22,8,0.3832,0.0622,2.5168
+learning or memory,22,8,0.3832,0.0622,2.5168
+cellular response to camp,19,7,0.331,0.0544,2.4851
+response to insulin,24,9,0.418,0.07,2.4851
+energy homeostasis,24,9,0.418,0.07,2.4851
+response to ethanol,36,14,0.6271,0.1089,2.4657
+negative regulation of autophagy,31,12,0.54,0.0933,2.4627
+cell chemotaxis,26,10,0.4529,0.0778,2.4586
+heart development,80,32,1.3935,0.2489,2.4586
+lactation,21,8,0.3658,0.0622,2.4527
+positive regulation of interferon-beta production,21,8,0.3658,0.0622,2.4527
+platelet activation,21,8,0.3658,0.0622,2.4527
+regulation of protein localization,35,14,0.6096,0.1089,2.4262
+negative regulation of transcription by rna polymerase ii,414,173,7.2113,1.3455,2.4172
+response to hypoxia,75,31,1.3064,0.2411,2.4111
+visual learning,18,7,0.3135,0.0544,2.4111
+cellular response to estradiol stimulus,18,7,0.3135,0.0544,2.4111
+inner ear morphogenesis,18,7,0.3135,0.0544,2.4111
+protein monoubiquitination,25,10,0.4355,0.0778,2.4042
+negative regulation of fat cell differentiation,25,10,0.4355,0.0778,2.4042
+telomere maintenance,39,16,0.6793,0.1244,2.3976
+substantia nigra development,20,8,0.3484,0.0622,2.3855
+positive regulation of tor signaling,20,8,0.3484,0.0622,2.3855
+extrinsic apoptotic signaling pathway via death domain receptors,20,8,0.3484,0.0622,2.3855
+regulation of protein stability,50,21,0.8709,0.1633,2.3761
+base-excision repair,22,9,0.3832,0.07,2.3648
+negative regulation of torc1 signaling,24,10,0.418,0.0778,2.3476
+transcription initiation at rna polymerase ii promoter,26,11,0.4529,0.0855,2.3331
+regulation of autophagy,39,17,0.6793,0.1322,2.3152
+negative regulation of neuron differentiation,19,8,0.331,0.0622,2.3152
+cellular response to leukemia inhibitory factor,39,17,0.6793,0.1322,2.3152
+hippocampus development,32,14,0.5574,0.1089,2.3007
+glycogen metabolic process,21,9,0.3658,0.07,2.3007
+antiviral innate immune response,23,10,0.4006,0.0778,2.2887
+protein stabilization,108,49,1.8812,0.3811,2.2875
+cell surface receptor signaling pathway,64,29,1.1148,0.2255,2.2786
+in utero embryonic development,100,46,1.7419,0.3578,2.2668
+integrin-mediated signaling pathway,44,20,0.7664,0.1555,2.2627
+protein dephosphorylation,29,13,0.5051,0.1011,2.2627
+post-embryonic development,33,15,0.5748,0.1167,2.2506
+cerebral cortex development,33,15,0.5748,0.1167,2.2506
+protein tetramerization,18,8,0.3135,0.0622,2.2412
+regulation of microtubule cytoskeleton organization,18,8,0.3135,0.0622,2.2412
+positive regulation of type i interferon production,18,8,0.3135,0.0622,2.2412
+negative regulation of protein-containing complex assembly,18,8,0.3135,0.0622,2.2412
+gene expression,60,28,1.0451,0.2178,2.2359
+activation of innate immune response,20,9,0.3484,0.07,2.2335
+response to virus,43,20,0.749,0.1555,2.2303
+innate immune response,136,67,2.3689,0.5211,2.1737
+neuron projection morphogenesis,25,12,0.4355,0.0933,2.1632
+adult locomotory behavior,17,8,0.2961,0.0622,2.1632
+negative regulation of cell adhesion,19,9,0.331,0.07,2.1632
+glucose homeostasis,37,18,0.6445,0.14,2.1632
+cellular response to starvation,40,20,0.6967,0.1555,2.1284
+notch signaling pathway,38,19,0.6619,0.1478,2.1266
+mitotic metaphase chromosome alignment,28,14,0.4877,0.1089,2.1142
+protein-containing complex assembly,55,28,0.958,0.2178,2.1125
+cellular response to amino acid starvation,22,11,0.3832,0.0855,2.1018
+female pregnancy,20,10,0.3484,0.0778,2.096
+defense response to gram-positive bacterium,20,10,0.3484,0.0778,2.096
+neural crest cell migration,18,9,0.3135,0.07,2.0892
+calcium-mediated signaling,18,9,0.3135,0.07,2.0892
+regulation of blood pressure,18,9,0.3135,0.07,2.0892
+positive regulation of cytokinesis,18,9,0.3135,0.07,2.0892
+protein modification process,37,19,0.6445,0.1478,2.0892
+erythrocyte differentiation,27,14,0.4703,0.1089,2.0636
+cellular response to oxidative stress,43,23,0.749,0.1789,2.0376
+muscle organ development,32,17,0.5574,0.1322,2.0376
+positive regulation of actin filament polymerization,21,11,0.3658,0.0855,2.0376
+positive regulation of synapse assembly,17,9,0.2961,0.07,2.0112
+positive regulation of transcription initiation by rna polymerase ii,26,14,0.4529,0.1089,2.0112
+centrosome cycle,27,15,0.4703,0.1167,1.9705
+protein polyubiquitination,51,29,0.8883,0.2255,1.9567
+negative regulation of neuron projection development,25,14,0.4355,0.1089,1.9567
+negative regulation of dna-templated transcription,231,133,4.0237,1.0344,1.955
+spermatid development,37,21,0.6445,0.1633,1.9516
+defense response to bacterium,37,21,0.6445,0.1633,1.9516
+defense response to virus,78,45,1.3586,0.35,1.9434
+regulation of rho protein signal transduction,16,9,0.2787,0.07,1.9287
+negative regulation of translation,38,22,0.6619,0.1711,1.925
+establishment of localization in cell,21,12,0.3658,0.0933,1.9221
+response to oxidative stress,48,28,0.8361,0.2178,1.9199
+protein localization,58,34,1.0103,0.2644,1.9165
+regulation of cell shape,51,30,0.8883,0.2333,1.9094
+protein catabolic process,24,14,0.418,0.1089,1.9001
+cell differentiation,180,110,3.1353,0.8555,1.8686
+transcription initiation-coupled chromatin remodeling,20,12,0.3484,0.0933,1.855
+rna polymerase ii preinitiation complex assembly,20,12,0.3484,0.0933,1.855
+nervous system development,121,75,2.1076,0.5833,1.846
+cellular response to type ii interferon,23,14,0.4006,0.1089,1.8412
+regulation of cell adhesion,31,19,0.54,0.1478,1.8412
+fatty acid biosynthetic process,26,16,0.4529,0.1244,1.8306
+signal transduction,391,246,6.8107,1.9132,1.8295
+learning,18,11,0.3135,0.0855,1.8261
+bone development,18,11,0.3135,0.0855,1.8261
+extracellular matrix organization,32,20,0.5574,0.1555,1.8152
+chemotaxis,21,13,0.3658,0.1011,1.8152
+regulation of transcription by rna polymerase ii,411,262,7.159,2.0376,1.8107
+retina development in camera-type eye,16,10,0.2787,0.0778,1.7912
+platelet aggregation,16,10,0.2787,0.0778,1.7912
+symbiont entry into host cell,16,10,0.2787,0.0778,1.7912
+skeletal muscle tissue development,16,10,0.2787,0.0778,1.7912
+phosphatidylinositol phosphate biosynthetic process,19,12,0.331,0.0933,1.7846
+smoothened signaling pathway,25,16,0.4355,0.1244,1.7761
+modulation of chemical synaptic transmission,28,18,0.4877,0.14,1.7732
+response to endoplasmic reticulum stress,34,22,0.5922,0.1711,1.7689
+axonogenesis,29,19,0.5051,0.1478,1.7481
+response to toxic substance,23,15,0.4006,0.1167,1.7481
+cell morphogenesis,35,23,0.6096,0.1789,1.7481
+positive regulation of cold-induced thermogenesis,30,20,0.5226,0.1555,1.725
+skeletal system development,30,20,0.5226,0.1555,1.725
+memory,24,16,0.418,0.1244,1.7195
+negative regulation of tor signaling,21,14,0.3658,0.1089,1.7157
+response to calcium ion,15,10,0.2613,0.0778,1.7037
+release of sequestered calcium ion into cytosol,15,10,0.2613,0.0778,1.7037
+brain development,61,43,1.0625,0.3344,1.6579
+regulation of macroautophagy,20,14,0.3484,0.1089,1.6486
+immune response,77,55,1.3412,0.4277,1.6412
+cholesterol homeostasis,24,17,0.418,0.1322,1.6371
+hematopoietic progenitor cell differentiation,24,17,0.418,0.1322,1.6371
+actin filament organization,42,30,0.7316,0.2333,1.6352
+cytoplasmic microtubule organization,17,12,0.2961,0.0933,1.6326
+ossification,18,13,0.3135,0.1011,1.6037
+positive regulation of gtpase activity,26,19,0.4529,0.1478,1.5961
+protein sumoylation,23,17,0.4006,0.1322,1.5782
+collagen fibril organization,15,11,0.2613,0.0855,1.5782
+cortical actin cytoskeleton organization,27,20,0.4703,0.1555,1.5782
+regulation of gtpase activity,15,11,0.2613,0.0855,1.5782
+macroautophagy,25,19,0.4355,0.1478,1.5417
+cell motility,17,13,0.2961,0.1011,1.5257
+spermatogenesis,127,99,2.2122,0.7699,1.5193
+adenylate cyclase-activating g protein-coupled receptor signaling pathway,22,17,0.3832,0.1322,1.5168
+actin cytoskeleton organization,88,69,1.5328,0.5366,1.5096
+g protein-coupled receptor signaling pathway,61,48,1.0625,0.3733,1.5026
+regulation of gene expression,61,48,1.0625,0.3733,1.5026
+cell adhesion,129,102,2.247,0.7933,1.499
+defense response to gram-negative bacterium,15,12,0.2613,0.0933,1.4627
+cell redox homeostasis,16,13,0.2787,0.1011,1.4433
+actomyosin structure organization,16,13,0.2787,0.1011,1.4433
+tor signaling,16,13,0.2787,0.1011,1.4433
+axon guidance,48,40,0.8361,0.3111,1.4203
+interstrand cross-link repair,18,15,0.3135,0.1167,1.4111
+myelination,18,15,0.3135,0.1167,1.4111
+response to bacterium,18,15,0.3135,0.1167,1.4111
+transcription elongation by rna polymerase ii,18,15,0.3135,0.1167,1.4111
+cell-cell adhesion,47,40,0.8187,0.3111,1.3906
+single fertilization,20,17,0.3484,0.1322,1.3855
+epidermis development,16,14,0.2787,0.1089,1.3437
+glucose metabolic process,17,15,0.2961,0.1167,1.3331
+locomotory behavior,17,15,0.2961,0.1167,1.3331
+mitotic spindle organization,36,32,0.6271,0.2489,1.3282
+neuron projection development,36,32,0.6271,0.2489,1.3282
+receptor-mediated endocytosis,19,17,0.331,0.1322,1.3152
+positive regulation of transcription elongation by rna polymerase ii,20,18,0.3484,0.14,1.3075
+heterochromatin formation,21,19,0.3658,0.1478,1.3007
+regulation of signal transduction,22,20,0.3832,0.1555,1.2944
+protein localization to plasma membrane,46,42,0.8013,0.3266,1.2915
+adaptive immune response,49,45,0.8535,0.35,1.2834
+microtubule cytoskeleton organization,54,50,0.9406,0.3889,1.2721
+ubiquitin-dependent protein catabolic process via the multivesicular body sorting pathway,14,13,0.2439,0.1011,1.2627
+regulation of rna splicing,35,34,0.6096,0.2644,1.2038
+ubiquitin-dependent protein catabolic process,82,81,1.4283,0.63,1.1806
+mismatch repair,17,17,0.2961,0.1322,1.1632
+cerebellum development,14,14,0.2439,0.1089,1.1632
+mitophagy,14,14,0.2439,0.1089,1.1632
+dna replication,60,61,1.0451,0.4744,1.1397
+regulation of dna-templated transcription,235,239,4.0934,1.8588,1.1389
+proteasome-mediated ubiquitin-dependent protein catabolic process,95,97,1.6548,0.7544,1.1334
+intracellular calcium ion homeostasis,18,19,0.3135,0.1478,1.0892
+lysosome organization,14,15,0.2439,0.1167,1.07
+synapse assembly,13,14,0.2264,0.1089,1.0636
+rescue of stalled ribosome,12,13,0.209,0.1011,1.0562
+protein import into nucleus,42,46,0.7316,0.3578,1.0348
+rho protein signal transduction,30,33,0.5226,0.2566,1.0299
+chromatin remodeling,120,133,2.0902,1.0344,1.0159
+mitochondrion organization,32,36,0.5574,0.28,0.9981
+mrna stabilization,12,14,0.209,0.1089,0.9567
+protein homooligomerization,31,36,0.54,0.28,0.9537
+mitotic cytokinesis,24,28,0.418,0.2178,0.949
+positive regulation of translation,24,28,0.418,0.2178,0.949
+central nervous system development,28,33,0.4877,0.2566,0.9337
+ribosomal large subunit biogenesis,13,16,0.2264,0.1244,0.883
+lipid catabolic process,13,16,0.2264,0.1244,0.883
+sensory perception of sound,31,38,0.54,0.2955,0.8778
+regulation of postsynapse assembly,12,15,0.209,0.1167,0.8636
+protein ubiquitination,123,153,2.1425,1.1899,0.8506
+autophagy,48,60,0.8361,0.4666,0.8471
+regulation of mrna stability,19,24,0.331,0.1867,0.8412
+protein homotetramerization,13,17,0.2264,0.1322,0.8006
+actin filament bundle assembly,13,17,0.2264,0.1322,0.8006
+cytoskeleton organization,40,52,0.6967,0.4044,0.7928
+epithelial cell differentiation,19,25,0.331,0.1944,0.7846
+androgen receptor signaling pathway,12,16,0.209,0.1244,0.7761
+flagellated sperm motility,15,20,0.2613,0.1555,0.7708
+protein processing,20,27,0.3484,0.21,0.7481
+endocytosis,51,70,0.8883,0.5444,0.7138
+endosome to lysosome transport,12,17,0.209,0.1322,0.6937
+dna-templated transcription,29,41,0.5051,0.3189,0.6777
+erad pathway,19,28,0.331,0.2178,0.6271
+lamellipodium assembly,10,15,0.1742,0.1167,0.6226
+intracellular iron ion homeostasis,12,18,0.209,0.14,0.6157
+calcium ion transport,14,21,0.2439,0.1633,0.6106
+cell projection organization,14,21,0.2439,0.1633,0.6106
+protein localization to centrosome,11,17,0.1916,0.1322,0.5782
+homophilic cell adhesion via plasma membrane adhesion molecules,21,32,0.3658,0.2489,0.5782
+phosphatidylinositol biosynthetic process,17,27,0.2961,0.21,0.5257
+cilium assembly,45,71,0.7838,0.5522,0.5168
+immune system process,13,21,0.2264,0.1633,0.5111
+endosomal transport,18,29,0.3135,0.2255,0.5042
+endosome organization,11,18,0.1916,0.14,0.5002
+cholesterol metabolic process,15,25,0.2613,0.1944,0.4627
+regulatory ncrna-mediated gene silencing,10,17,0.1742,0.1322,0.4527
+chromatin organization,81,135,1.4109,1.0499,0.4332
+blood coagulation,11,19,0.1916,0.1478,0.4262
+microtubule-based movement,28,49,0.4877,0.3811,0.3773
+regulation of translational initiation,10,18,0.1742,0.14,0.3747
+chaperone-mediated protein folding,10,18,0.1742,0.14,0.3747
+chemical synaptic transmission,23,42,0.4006,0.3266,0.3219
+protein deubiquitination,37,70,0.6445,0.5444,0.2613
+mrna transport,22,43,0.3832,0.3344,0.2273
+"retrograde transport, endosome to golgi",23,45,0.4006,0.35,0.2246
+transport across blood-brain barrier,14,28,0.2439,0.2178,0.2121
+ribosome biogenesis,10,21,0.1742,0.1633,0.1632
+"regulation of alternative mrna splicing, via spliceosome",14,29,0.2439,0.2255,0.1632
+protein secretion,8,17,0.1393,0.1322,0.1632
+visual perception,16,33,0.2787,0.2566,0.1632
+protein folding,29,61,0.5051,0.4744,0.1158
+lipid metabolic process,26,55,0.4529,0.4277,0.1107
+cognition,9,20,0.1568,0.1555,0.0928
+"mrna cis splicing, via spliceosome",8,18,0.1393,0.14,0.0852
+carbohydrate metabolic process,14,31,0.2439,0.2411,0.07
+golgi organization,21,47,0.3658,0.3655,0.0376
+protein maturation,12,28,0.209,0.2178,0.0056
+autophagosome assembly,16,37,0.2787,0.2878,0.0027
+proteolysis,82,185,1.4283,1.4388,-0.001
+autophagosome maturation,10,24,0.1742,0.1867,-0.0213
+gastrulation,10,24,0.1742,0.1867,-0.0213
+dna replication initiation,9,22,0.1568,0.1711,-0.0385
+regulation of translation,24,57,0.418,0.4433,-0.051
+spliceosomal snrnp assembly,8,20,0.1393,0.1555,-0.0592
+mrna 3'-end processing,9,23,0.1568,0.1789,-0.0999
+"mrna splicing, via spliceosome",42,105,0.7316,0.8166,-0.1385
+endocytic recycling,18,46,0.3135,0.3578,-0.1435
+"retrograde vesicle-mediated transport, golgi to endoplasmic reticulum",9,24,0.1568,0.1867,-0.1588
+small gtpase-mediated signal transduction,28,74,0.4877,0.5755,-0.2077
+phosphatidylinositol dephosphorylation,9,26,0.1568,0.2022,-0.2698
+glycolytic process,14,40,0.2439,0.3111,-0.2875
+nucleocytoplasmic transport,11,32,0.1916,0.2489,-0.2963
+nucleosome assembly,23,65,0.4006,0.5055,-0.2963
+fatty acid metabolic process,7,22,0.1219,0.1711,-0.3604
+exocytosis,16,48,0.2787,0.3733,-0.3641
+rna processing,16,48,0.2787,0.3733,-0.3641
+regulation of small gtpase mediated signal transduction,30,89,0.5226,0.6922,-0.3745
+muscle contraction,6,20,0.1045,0.1555,-0.4218
+cytoplasmic translation,13,41,0.2264,0.3189,-0.4218
+"nuclear-transcribed mrna catabolic process, nonsense-mediated decay",12,38,0.209,0.2955,-0.4218
+mrna export from nucleus,12,39,0.209,0.3033,-0.4583
+xenobiotic metabolic process,10,33,0.1742,0.2566,-0.4649
+translational initiation,8,27,0.1393,0.21,-0.4743
+monoatomic ion transport,10,35,0.1742,0.2722,-0.5473
+regulation of arf protein signal transduction,6,22,0.1045,0.1711,-0.5531
+monoatomic ion transmembrane transport,6,22,0.1045,0.1711,-0.5531
+methylation,23,80,0.4006,0.6222,-0.5917
+protein glycosylation,7,27,0.1219,0.21,-0.6442
+protein o-linked glycosylation,6,24,0.1045,0.1867,-0.6733
+ribosomal small subunit biogenesis,11,42,0.1916,0.3266,-0.6781
+gluconeogenesis,6,25,0.1045,0.1944,-0.7299
+rna splicing,39,150,0.6793,1.1666,-0.7533
+transmembrane transport,7,31,0.1219,0.2411,-0.8368
+rrna processing,24,101,0.418,0.7855,-0.8654
+intermediate filament cytoskeleton organization,6,28,0.1045,0.2178,-0.8875
+intracellular protein transport,33,145,0.5748,1.1277,-0.9392
+protein transport,69,306,1.2019,2.3798,-0.9697
+mrna processing,48,219,0.8361,1.7032,-1.0035
+translation,28,145,0.4877,1.1277,-1.1687
+endoplasmic reticulum to golgi vesicle-mediated transport,13,70,0.2264,0.5444,-1.1792
+aerobic respiration,5,31,0.0871,0.2411,-1.2519
+rna catabolic process,4,27,0.0697,0.21,-1.3223
+vesicle-mediated transport,17,133,0.2961,1.0344,-1.733
+positive regulation of macromolecule biosynthetic process,2,26,0.0348,0.2022,-2.0068
+lipid transport,5,64,0.0871,0.4977,-2.2743
+oxidative phosphorylation,2,42,0.0348,0.3266,-2.6781
+respiratory electron transport chain,5,95,0.0871,0.7388,-2.8368
+"mitochondrial electron transport, nadh to ubiquinone",2,54,0.0348,0.42,-3.0332
+proton motive force-driven atp synthesis,2,74,0.0348,0.5755,-3.4807
+aerobic electron transport chain,0,27,0.0,0.21,-3.6442
+catecholamine biosynthetic process,0,49,0.0,0.3811,-4.4807
+carboxylic acid metabolic process,0,55,0.0,0.4277,-4.6442
+amino acid metabolic process,0,55,0.0,0.4277,-4.6442
+atp synthesis coupled electron transport,0,112,0.0,0.8711,-5.657

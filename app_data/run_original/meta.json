@@ -1,0 +1,8 @@
+{
+  "nodes": 23389,
+  "edges": 100000,
+  "cancer": 3273,
+  "train": 16372,
+  "test": 7017,
+  "intended_centralities": false
+}

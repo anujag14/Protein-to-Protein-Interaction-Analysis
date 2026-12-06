@@ -1,0 +1,11 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45
+scipy>=1.11
+# Only needed to re-run prepare_data.py locally (not by the app itself):
+networkx>=3.2
+openpyxl>=3.1

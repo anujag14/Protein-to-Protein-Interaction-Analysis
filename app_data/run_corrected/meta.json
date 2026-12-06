@@ -1,0 +1,8 @@
+{
+  "nodes": 23389,
+  "edges": 100000,
+  "classified": 7621,
+  "cancer_share": 0.4295,
+  "train": 5334,
+  "test": 2287
+}
