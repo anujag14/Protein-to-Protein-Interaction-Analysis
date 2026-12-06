@@ -34,6 +34,31 @@ carries information about its role in cancer.
 
 ---
 
+## 🎯 Research Question
+
+**Main question:** Within the human protein-protein interaction network, do cancer-associated proteins occupy
+measurably different positions from other proteins, and can those positions (degree, betweenness, closeness and
+eigenvector centrality, clustering coefficient and community membership) be used by machine-learning models to
+identify which proteins are associated with cancer?
+
+| | Sub-question |
+|---|---|
+| **RQ1 · Topology** | Do cancer-associated proteins differ from other proteins in degree, centrality and clustering, and are they over-represented among the most connected hub proteins? |
+| **RQ2 · Prediction** | How well can Random Forest, SVM, Logistic Regression, Gradient Boosting and XGBoost classify cancer association on a held-out test set, measured by ROC-AUC, precision, recall and F1? |
+| **RQ3 · Explanation** | Which features drive the predictions according to SHAP, and do they agree with network-medicine theory that disease proteins cluster at hubs and bridges? |
+| **RQ4 · Validity** | How much of the predictive performance remains once annotation bias and label leakage are removed, and what does that reveal about the true signal in network position? |
+
+**Hypothesis (H1):** cancer-associated proteins have higher centrality than other proteins, and centrality
+features improve classification over chance.
+**Null hypothesis (H0):** network position carries no information about cancer association.
+
+**Answers in brief:** RQ1, yes: cancer proteins are strongly over-represented among hubs (55% of the top 2,000 vs
+31% overall). RQ2: ROC-AUC up to 0.915 in the original pipeline. RQ3: centrality features carry the network
+signal once the pipeline is corrected. RQ4: after removing the annotation shortcut, ROC-AUC is about 0.63, so H0
+is rejected, but the true signal is modest.
+
+---
+
 ## 🔍 Key Findings
 
 | | Finding |
@@ -212,5 +237,7 @@ the corrected pipeline.
 ## 📄 License
 
 MIT License. Free to use and adapt with attribution.
+
+
 
 
