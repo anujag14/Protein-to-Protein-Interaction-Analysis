@@ -1,5 +1,5 @@
 """
-🧬 Cancer Protein Detection from PPI Network Topology — Streamlit app
+🧬 Cancer Protein Detection from PPI Network Topology: Streamlit app
 Author: Anuja Gaikwad · MSc Data Science (Distinction), Coventry University
 
 Reads the pre-computed network files in app_data/ (built by prepare_data.py from
@@ -181,22 +181,22 @@ def style(fig, h=420):
 # ─────────────────────────────── Sidebar ───────────────────────────────
 with st.sidebar:
     st.markdown("## 🧬 PPI Cancer ML")
-    st.markdown("**Anuja Gaikwad**  \nMSc Data Science — Distinction  \nCoventry University · 2024/25")
+    st.markdown("**Anuja Gaikwad**  \nMSc Data Science, Distinction  \nCoventry University · 2024/25")
     st.markdown("---")
     st.markdown("**Network in this app**")
     st.caption(meta["network_source"])
     st.markdown(f"- {meta['sub_nodes']:,} proteins\n- {meta['sub_edges']:,} edges\n"
                 f"- {meta['communities']} Louvain communities")
     st.markdown("---")
-    st.markdown("[📂 GitHub repo](https://github.com/anujag14/Protein-to-Protein-Interaction-Analysis)  \n"
-                "[🔗 LinkedIn](https://www.linkedin.com/in/anuja-gaikwad)  \n"
-                "[📄 Dissertation PDF](https://github.com/anujag14/Protein-to-Protein-Interaction-Analysis/blob/main/Gaikwad_Anuja_15328559_2025.pdf)")
+    st.markdown("📂 [GitHub repo](https://github.com/anujag14/Protein-to-Protein-Interaction-Analysis)  \n"
+                "🔗 [LinkedIn](https://www.linkedin.com/in/anuja-gaikwad)  \n"
+                "📄 [Dissertation PDF](https://github.com/anujag14/Protein-to-Protein-Interaction-Analysis/blob/main/Gaikwad_Anuja_15328559_2025.pdf)")
 
 # ─────────────────────────────── Hero ───────────────────────────────
 st.markdown(f"""
 <div class="hero">
   <h1>🧬 Cancer Protein Detection from PPI Network Topology</h1>
-  <p>Can a protein's <b>position</b> in the human interaction network — its degree, centrality and community —
+  <p>Can a protein's <b>position</b> in the human interaction network (its degree, centrality and community)
   predict whether it is cancer-associated? Graph features + XGBoost + SHAP + NLP on UniProt annotations.</p>
   <span class="tag">NetworkX</span><span class="tag">XGBoost</span><span class="tag">SHAP</span>
   <span class="tag">Louvain communities</span><span class="tag">NLP · GO text mining</span>
@@ -223,7 +223,7 @@ tabs = st.tabs(["📌 Overview", "🕸️ Network Explorer", "📊 Topology Anal
 # ─────────────────────────────── Overview ───────────────────────────────
 with tabs[0]:
     st.markdown('<div class="section">Research question</div>', unsafe_allow_html=True)
-    st.markdown("> *Can a protein's network position — its degree, centrality and community membership — "
+    st.markdown("> *Can a protein's network position (its degree, centrality and community membership) "
                 "predict its association with cancer?*")
     st.markdown('<div class="section">Pipeline</div>', unsafe_allow_html=True)
     st.markdown('<div class="pipe"><div>UniProt annotations</div><span>➜</span><div>Cancer labelling (keywords)</div>'
@@ -236,15 +236,15 @@ with tabs[0]:
     with l:
         st.markdown('<div class="section">Key findings</div>', unsafe_allow_html=True)
         st.markdown("""
-- **Original run reproduced exactly** — Table 1 recomputed to four decimals; XGBoost added on the same split
+- **Original run reproduced exactly**: Table 1 recomputed to four decimals; XGBoost added on the same split
   scores best (ROC-AUC 0.915 vs Gradient Boosting 0.913).
-- **Validation caught a shortcut** — SHAP showed the original models leaned on "is this protein annotated?",
+- **Validation caught a shortcut**: SHAP showed the original models leaned on "is this protein annotated?",
   not on network position; centrality features had never been stored.
-- **Corrected result** — with the shortcut removed and real centralities, topology gives a modest but genuine
+- **Corrected result**: with the shortcut removed and real centralities, topology gives a modest but genuine
   signal (ROC-AUC ≈ 0.63); degree and eigenvector centrality are the strongest predictors.
-- **Hubs are enriched for cancer proteins** — the cancer share rises among the most-connected proteins.
-- **Disease modules are detectable** — e.g. the TP53 · RB1 · E2F1 · CDK2/4 · CCND1 cell-cycle cluster.
-- **"False positives" are interesting** — highly central metabolic hubs may be cancer *dependencies*.
+- **Hubs are enriched for cancer proteins**: the cancer share rises among the most-connected proteins.
+- **Disease modules are detectable**: e.g. the TP53 · RB1 · E2F1 · CDK2/4 · CCND1 cell-cycle cluster.
+- **"False positives" are interesting**: highly central metabolic hubs may be cancer *dependencies*.
 """)
     with r:
         st.markdown('<div class="section">Class balance in this network</div>', unsafe_allow_html=True)
@@ -255,18 +255,18 @@ with tabs[0]:
         st.plotly_chart(style(fig, 300).update_layout(showlegend=False), width="stretch")
         st.caption(f"Across all {meta['human_proteins']:,} human UniProt proteins the keyword rule labels "
                    f"{meta['human_cancer_share']:.0%} as cancer-associated; the share rises in the top-degree "
-                   "subgraph — the 'cancer proteins are hubs' effect.")
+                   "subgraph: the 'cancer proteins are hubs' effect.")
 
     with st.expander("ℹ️ About the data behind this app"):
         st.markdown(f"""
-* **Annotations:** `protein.xlsx` (UniProt) — {meta['uniprot_rows']:,} rows, filtered to
+* **Annotations:** `protein.xlsx` (UniProt): {meta['uniprot_rows']:,} rows, filtered to
   **{meta['human_proteins']:,} *Homo sapiens*** proteins.
-* **Network:** {meta['network_source']} — {meta['full_edges']:,} interactions → top-2,000 proteins by degree
+* **Network:** {meta['network_source']}, {meta['full_edges']:,} interactions → top-2,000 proteins by degree
   ({meta['sub_nodes']:,} nodes, {meta['sub_edges']:,} edges), exactly the dissertation's top-2000 network.
 * **Labels:** the keyword rule from the project code (`p53`, `apoptosis`, `cell cycle`, `kinase`, `wnt`, …)
   applied to pathway, GO process, protein and gene names.
 * **Cancer neighbour ratio:** share of a protein's partners that are cancer-labelled, as in the original
-  `extract_features` code — but computed from **training-set labels only**, so test labels never leak in.
+  `extract_features` code, but computed from **training-set labels only**, so test labels never leak in.
 * **Split:** 70 / 30 stratified, `random_state=42`. XGBoost: 100 trees, learning rate 0.1, max depth 3.
 * **Model Performance** reproduces dissertation Table 1 from the original code and adds XGBoost; the
   interactive SHAP and estimator views use an XGBoost trained on the top-2,000 network shown here.
@@ -281,7 +281,7 @@ with tabs[1]:
     colour_by = b.radio("Colour nodes by", ["Cancer vs Normal (keyword rule)",
                                             "Cancer vs Normal ('cancer' text match, README figures)",
                                             "Louvain community"])
-    search = cc.selectbox("Highlight a protein", ["—"] + sorted(nodes["Gene"].astype(str).unique().tolist()))
+    search = cc.selectbox("Highlight a protein", ["(none)"] + sorted(nodes["Gene"].astype(str).unique().tolist()))
 
     sub = nodes.nlargest(size, "Degree").copy()
     xc, yc = ("x", "y") if size == 2000 else (f"x{size}", f"y{size}")
@@ -302,7 +302,7 @@ with tabs[1]:
     sub["TypeShown"] = sub.Type
     if "text match" in colour_by:
         sub["TypeShown"] = np.where(sub.Cancer_Text_Match == 1, "Cancer", "Normal")
-    sub["PathwayShown"] = sub.Pathway.fillna("").replace("", "—")
+    sub["PathwayShown"] = sub.Pathway.fillna("").replace("", "n/a")
     cd_cols = ["Entry", "TypeShown", "Full_Name", "Gene", "PathwayShown", "Degree", "Community"]
     msize = {100: 13, 200: 12, 500: 10, 1000: 9, 2000: 9}[size]
     if colour_by.startswith("Cancer"):
@@ -321,7 +321,7 @@ with tabs[1]:
                 x=d.px, y=d.py, mode="markers", name=f"Community {cm} ({len(d)})", customdata=d[cd_cols],
                 marker=dict(size=msize, color=col, line=dict(width=.6, color="white")),
                 hovertemplate=hover, hoverlabel=dict(bgcolor=col, font=dict(color="white"))))
-    if search != "—" and search in set(sub.Gene.astype(str)):
+    if search != "(none)" and search in set(sub.Gene.astype(str)):
         hit = sub[sub.Gene.astype(str) == search].iloc[0]
         fig.add_trace(go.Scatter(x=[hit.px], y=[hit.py], mode="markers+text", text=[f"<b>{search}</b>"],
                                  textposition="top center", hoverinfo="skip", name="Selected",
@@ -330,16 +330,16 @@ with tabs[1]:
     fig.update_yaxes(visible=False)
     fig.add_annotation(text=f"Nodes: {len(sub):,} | Edges: {len(e):,}", xref="paper", yref="paper", x=0, y=-0.02,
                        showarrow=False, font=dict(color="#6C757D", size=12))
-    fig.update_layout(title=dict(text=f"Interactive PPI Network — Top {size}", x=.5, font=dict(size=20)),
+    fig.update_layout(title=dict(text=f"Interactive PPI Network: Top {size}", x=.5, font=dict(size=20)),
                       legend=dict(orientation="h", y=1.02, x=1, xanchor="right"))
     st.plotly_chart(style(fig, 680), width="stretch")
     st.caption("Hover a node for its details, drag to zoom, double-click to reset. Built from every PPI_1.csv "
                "interaction between UniProt-annotated proteins, as in the dissertation's ppi_4.py "
                "(Top 2000 = 2,000 nodes, 96,732 edges).")
-    if search != "—" and search not in set(sub.Gene.astype(str)):
+    if search != "(none)" and search not in set(sub.Gene.astype(str)):
         st.info(f"{search} is outside the top {size}. Choose a larger subgraph to see it.")
 
-    if search != "—":
+    if search != "(none)":
         hit = nodes[nodes.Gene.astype(str) == search].iloc[0]
         nb = pd.concat([edges[edges.source == hit.Entry].target, edges[edges.target == hit.Entry].source])
         nbd = nodes[nodes.Entry.isin(nb)]
@@ -351,7 +351,7 @@ with tabs[1]:
         kpi(k[3], int(hit.Degree), "Degree", f"rank #{int((nodes.Degree > hit.Degree).sum()) + 1}")
         kpi(k[4], f"{(nbd.is_cancer.mean() if len(nbd) else 0):.0%}", "Cancer neighbours", f"{len(nbd)} partners")
 
-    st.markdown('<div class="section">Subgraph properties (dissertation Appendix C, Table 4 — reproduced)</div>',
+    st.markdown('<div class="section">Subgraph properties (dissertation Appendix C, Table 4: reproduced)</div>',
                 unsafe_allow_html=True)
     l, r = st.columns([1.35, 1])
     l.dataframe(SUBGRAPHS, width="stretch", hide_index=True)
@@ -366,7 +366,7 @@ with tabs[1]:
                "'cancer' text-match label (32 cancer proteins in the top 2,000); the models use the broader "
                "keyword rule from the classification code.")
 
-    st.markdown('<div class="section">Louvain communities — disease-module enrichment</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section">Louvain communities: disease-module enrichment</div>', unsafe_allow_html=True)
     comm = (nodes.groupby("Community")
             .agg(Proteins=("Entry", "size"), Cancer_share=("is_cancer", "mean"), Mean_degree=("Degree", "mean"),
                  Hubs=("Gene", lambda s: ", ".join(nodes.loc[s.index].nlargest(5, "Degree").Gene.astype(str))))
@@ -392,7 +392,7 @@ with tabs[2]:
         _, pval = mannwhitneyu(ca, no, alternative="two-sided")
         rows.append({"Feature": NICE[f], "Cancer median": ca.median(), "Normal median": no.median(),
                      "Cancer mean": ca.mean(), "Normal mean": no.mean(), "Ratio (mean)": ca.mean() / max(no.mean(), 1e-12),
-                     "p-value": pval, "Significant (p<0.05)": "✅" if pval < .05 else "—"})
+                     "p-value": pval, "Significant (p<0.05)": "✅" if pval < .05 else "No"})
     stats_df = pd.DataFrame(rows)
     l, r = st.columns([1, 1.25])
     with l:
@@ -417,7 +417,7 @@ with tabs[2]:
     dd = nodes.groupby(["Degree", "Type"]).size().reset_index(name="Proteins")
     fig = px.scatter(dd, x="Degree", y="Proteins", color="Type", log_x=True, log_y=True,
                      color_discrete_map={"Cancer": CANCER, "Normal": NORMAL},
-                     title="Degree distribution (log–log) — heavy-tailed, hub-dominated")
+                     title="Degree distribution (log-log): heavy-tailed, hub-dominated")
     r.plotly_chart(style(fig, 400), width="stretch")
 
     fig = px.scatter(nodes, x="Closeness_Centrality", y="Betweenness_Centrality", color="Type", size="Degree",
@@ -490,18 +490,18 @@ with tabs[3]:
                              width="stretch", key=f"cm_{key}_{n}")
         st.caption(note)
 
-    st.markdown('<div class="section">① Table 1 — original dissertation run, reproduced, with XGBoost added</div>',
+    st.markdown('<div class="section">① Table 1: original dissertation run, reproduced, with XGBoost added</div>',
                 unsafe_allow_html=True)
     om = RUNS["original"]["meta"]
     st.markdown(f"Re-running `ppi_1.py` on the project data (100,000 interactions sampled from PPI_1.csv with "
                 f"`random_state=42` → {om['nodes']:,} proteins, {om['cancer']:,} cancer-labelled; 70/30 stratified "
-                f"split) reproduces **Table 1 and Fig 5 of the dissertation exactly** — every metric to four decimals "
+                f"split) reproduces **Table 1 and Fig 5 of the dissertation exactly**: every metric to four decimals "
                 f"and every confusion matrix. **XGBoost** (100 trees, learning rate 0.1, max depth 3, as in section 3.3) "
                 f"was trained on the identical split.")
     render_run(RUNS["original"], "orig", "Computed by scripts/reproduce_table1.py. RF, SVM, LR and Gradient Boosting "
                "rows match dissertation Table 1; the XGBoost row is the added run.")
 
-    st.markdown('<div class="section">② Validation — what is driving those scores?</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section">② Validation: what is driving those scores?</div>', unsafe_allow_html=True)
     l, r = st.columns([1, 1.2])
     imp_o = RUNS["original"]["shap_imp"]
     fig = px.bar(imp_o.sort_values(), orientation="h", color_discrete_sequence=[CANCER],
@@ -512,22 +512,21 @@ with tabs[3]:
 <div class="note">Explaining the original XGBoost with SHAP shows it relies almost entirely on
 <b>Protein Length</b>, and that every centrality feature is exactly zero. Two pipeline issues explain this:<br><br>
 <b>1 · Annotation shortcut.</b> {RUNS['original']['unannotated_share']:.0%} of network proteins have no UniProt
-annotation, so their length is recorded as 0 — and with no annotation text they can never match a cancer keyword.
+annotation, so their length is recorded as 0, and with no annotation text they can never match a cancer keyword.
 "Length = 0" therefore means "always normal", which inflates accuracy and AUC.<br><br>
 <b>2 · Centralities never stored.</b> In <code>ppi_1.py</code> the metric-saving code sits after a
 <code>return</code>, so degree, betweenness, closeness, eigenvector and clustering features were all 0.<br><br>
 The corrected run below classifies only annotated proteins, computes the centralities, and builds the
 neighbour feature from training labels only.</div>""", unsafe_allow_html=True)
 
-    st.markdown('<div class="section">③ Corrected run — same network, leakage removed</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section">③ Corrected run: same network, leakage removed</div>', unsafe_allow_html=True)
     cm_meta = RUNS["corrected"]["meta"]
     st.markdown(f"{cm_meta['classified']:,} annotated proteins from the same {cm_meta['nodes']:,}-protein network "
                 f"({cm_meta['cancer_share']:.0%} cancer-labelled), same 70/30 split settings and hyperparameters.")
     render_run(RUNS["corrected"], "corr", "Computed by scripts/corrected_run.py. Network topology carries a real but "
-               "modest signal (AUC ≈ 0.63) — consistent with the dissertation's own Appendix C t-tests, where no "
-               "single centrality differed significantly between cancer and normal proteins.")
+               "modest signal (AUC ≈ 0.63): well above the majority baseline, but far below the original 0.91.")
 
-    with st.expander("🎛️ Interactive model (top-2,000 hub network) — powers the SHAP and Live Estimator tabs"):
+    with st.expander("🎛️ Interactive model (top-2,000 hub network), used by the SHAP and Live Estimator tabs"):
         st.markdown('<div class="note">A separate XGBoost trained on the top-2,000 proteins by degree from the '
                     'high-confidence interactions (score &gt; 0.7), with real centralities and a training-label '
                     'neighbour feature. Used for the interactive views in this app.</div>', unsafe_allow_html=True)
@@ -547,7 +546,7 @@ neighbour feature from training labels only.</div>""", unsafe_allow_html=True)
         kpi(k[3], f"{f1_score(y_test, yhat):.2f}", "F1", red=True)
 # ─────────────────────────────── SHAP ───────────────────────────────
 with tabs[4]:
-    st.markdown('<div class="section">Dissertation network (corrected run) — Fig 7 & Fig 8, interactive</div>',
+    st.markdown('<div class="section">Dissertation network (corrected run): Fig 7 & Fig 8, interactive</div>',
                 unsafe_allow_html=True)
     l, r = st.columns([1, 1.35])
     rf_imp = RUNS["corrected"]["rf_imp"].sort_values()
@@ -574,8 +573,8 @@ with tabs[4]:
     fig.add_vline(x=0, line_color="#9AA5B1")
     r.plotly_chart(style(fig, 460), width="stretch")
     st.caption("Same style as dissertation Fig 7 (Random Forest importance) and Fig 8 (SHAP), computed on the "
-               "corrected run — centrality features (eigenvector, closeness, betweenness) carry the network signal.")
-    st.markdown('<div class="section">SHAP feature importance — interactive model (top-2,000 hubs)</div>',
+               "corrected run: centrality features (eigenvector, closeness, betweenness) carry the network signal.")
+    st.markdown('<div class="section">SHAP feature importance: interactive model (top-2,000 hubs)</div>',
                 unsafe_allow_html=True)
     imp = pd.DataFrame({"Feature": [NICE[f] for f in FEATURES], "Mean |SHAP|": np.abs(shap_vals).mean(0)}) \
         .sort_values("Mean |SHAP|")
@@ -598,7 +597,7 @@ with tabs[4]:
     bees = pd.concat(bees)
     fig = px.scatter(bees, x="SHAP", y="jitter", color="Feature value (percentile)", hover_data=["Feature", "Gene"],
                      color_continuous_scale=[[0, NORMAL], [.5, "#C9B6E4"], [1, CANCER]],
-                     title="SHAP summary — each dot is a protein (red = high feature value)")
+                     title="SHAP summary: each dot is a protein (red = high feature value)")
     fig.update_traces(marker=dict(size=3.5, opacity=.65))
     fig.update_yaxes(tickvals=list(range(len(order))), ticktext=order, title="")
     fig.add_vline(x=0, line_color="#9AA5B1")
@@ -611,14 +610,14 @@ with tabs[4]:
     col_by = l.selectbox("Colour by", FEATURES, index=4, format_func=lambda f: NICE[f])
     l.markdown('<div class="note">Positive SHAP pushes a protein towards the <b>cancer</b> class. '
                'In both the corrected run and this model, degree and eigenvector centrality rank among the strongest '
-               'predictors — '
+               'predictors, '
                'consistent with network-medicine theory that disease genes cluster at hubs.</div>',
                unsafe_allow_html=True)
     j = FEATURES.index(dep)
     dd = pd.DataFrame({NICE[dep]: nodes[dep], "SHAP": shap_vals[:, j], NICE[col_by]: nodes[col_by],
                        "Gene": nodes.Gene, "Type": nodes.Type})
     fig = px.scatter(dd, x=NICE[dep], y="SHAP", color=NICE[col_by], hover_data=["Gene", "Type"],
-                     color_continuous_scale="Viridis", title=f"SHAP dependence — {NICE[dep]}")
+                     color_continuous_scale="Viridis", title=f"SHAP dependence: {NICE[dep]}")
     if nodes[dep].max() > 50 * max(nodes[dep].median(), 1e-9):
         fig.update_xaxes(type="log")
     fig.add_hline(y=0, line_color="#9AA5B1")
@@ -678,9 +677,9 @@ with tabs[5]:
                           dict(range=[65, 100], color="#FDE2E4")],
                    threshold=dict(line=dict(color=NAVY, width=3), value=50))))
     l.plotly_chart(style(fig, 330), width="stretch")
-    verdict = ("🔴 **Likely cancer-associated** — the profile looks like a hub/bridge protein."
-               if prob >= .65 else "🟡 **Borderline** — mixed signals from the network features."
-               if prob >= .35 else "🔵 **Likely non-cancer** — a peripheral, low-centrality profile.")
+    verdict = ("🔴 **Likely cancer-associated**: the profile looks like a hub/bridge protein."
+               if prob >= .65 else "🟡 **Borderline**: mixed signals from the network features."
+               if prob >= .35 else "🔵 **Likely non-cancer**: a peripheral, low-centrality profile.")
     l.markdown(verdict)
     contrib = pd.DataFrame({"Feature": [NICE[f] for f in FEATURES], "SHAP": sv,
                             "Value": x.iloc[0].values}).sort_values("SHAP", key=np.abs).tail(9)
@@ -736,34 +735,34 @@ with tabs[6]:
     l.plotly_chart(style(fig, 400).update_layout(showlegend=False), width="stretch")
     r.markdown(f"""
 <div class="note">The raw UniProt export contains more <b>snow-crab</b> proteins
-(<i>Chionoecetes opilio</i>, synonym <i>Cancer opilio</i>) than human ones — <i>Cancer</i> is also a crab genus.
+(<i>Chionoecetes opilio</i>, synonym <i>Cancer opilio</i>) than human ones, because <i>Cancer</i> is also a crab genus.
 A naïve rule such as <code>'cancer' in str(row)</code> would label thousands of crab proteins as
 “cancer-associated”.<br><br>
 This app therefore filters to <b><i>Homo sapiens</i></b> ({meta['human_proteins']:,} proteins) before
-labelling — a good example of why NLP-based labels need domain checks.</div>
+labelling. It is a good example of why NLP-based labels need domain checks.</div>
 """, unsafe_allow_html=True)
 
 # ─────────────────────────────── Gallery ───────────────────────────────
 with tabs[7]:
     REPORT = IMAGES / "report"
     st.markdown('<div class="section">Network figures from the project (README)</div>', unsafe_allow_html=True)
-    readme = [("ppi_network_top2000.jpg", "Interactive PPI Network — Top 2000 (2,000 nodes · 96,732 edges)"),
+    readme = [("ppi_network_top2000.jpg", "Interactive PPI Network: Top 2000 (2,000 nodes · 96,732 edges)"),
               ("ppi_network_cancer_highlighted.jpg", "Cancer protein LDOC1 highlighted with its metadata"),
-              ("ppi_network_cancer_vs_normal.jpg", "PPI network — cancer (red) vs normal (blue) proteins"),
-              ("ppi_network_100nodes.jpg", "Network visualisation — top 100 nodes")]
+              ("ppi_network_cancer_vs_normal.jpg", "PPI network: cancer (red) vs normal (blue) proteins"),
+              ("ppi_network_100nodes.jpg", "Network visualisation: top 100 nodes")]
     found = [(f, c) for f, c in readme if (IMAGES / f).exists()]
     cols = st.columns(2)
     for i_, (f, cap) in enumerate(found):
         cols[i_ % 2].image(str(IMAGES / f), caption=cap, width="stretch")
 
     st.markdown('<div class="section">Figures from the dissertation</div>', unsafe_allow_html=True)
-    rep_figs = [("fig9_top100.jpg", "Fig 9 — PPI network, top 100 proteins by degree"),
-                ("fig9_top200.jpg", "Fig 9 — PPI network, top 200 proteins by degree"),
-                ("fig9_top500.jpg", "Fig 9 — PPI network, top 500 proteins by degree"),
-                ("fig4_roc.png", "Fig 4 — ROC curves for the ML models"),
-                ("fig5_confusion.png", "Fig 5 — Confusion matrices"),
-                ("fig7_rf_importance.png", "Fig 7 — Random Forest feature importance"),
-                ("fig8_shap.png", "Fig 8 — SHAP values")]
+    rep_figs = [("fig9_top100.jpg", "Fig 9: PPI network, top 100 proteins by degree"),
+                ("fig9_top200.jpg", "Fig 9: PPI network, top 200 proteins by degree"),
+                ("fig9_top500.jpg", "Fig 9: PPI network, top 500 proteins by degree"),
+                ("fig4_roc.png", "Fig 4: ROC curves for the ML models"),
+                ("fig5_confusion.png", "Fig 5: Confusion matrices"),
+                ("fig7_rf_importance.png", "Fig 7: Random Forest feature importance"),
+                ("fig8_shap.png", "Fig 8: SHAP values")]
     found = [(f, c) for f, c in rep_figs if (REPORT / f).exists()]
     for f, cap in found[:3]:
         st.image(str(REPORT / f), caption=cap, width="stretch")

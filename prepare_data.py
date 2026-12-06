@@ -1,7 +1,7 @@
 """
-prepare_data.py — builds the small, pre-computed files the Streamlit app loads.
+prepare_data.py: builds the small, pre-computed files the Streamlit app loads.
 
-Run once locally (takes ~1–3 minutes), then commit the `app_data/` folder:
+Run once locally (takes ~1-3 minutes), then commit the `app_data/` folder:
 
     python prepare_data.py                       # GO functional-association network (default)
     python prepare_data.py --pairs data/PPI_all_pairs.csv.gz     # dissertation top-2000 network (used by the app)
@@ -18,7 +18,7 @@ Pipeline (mirrors the dissertation code in codes.zip):
        • --ppi given  → edges from 'Protein A' / 'Protein B' columns (score > 0.7 if present)
        • otherwise    → GO functional-association edges: two proteins are linked when
                         they share >= 2 specific GO biological-process terms (terms with
-                        2–40 human members). GO terms containing any cancer keyword are
+                        2-40 human members). GO terms containing any cancer keyword are
                         excluded from edge-building so the label is not baked into edges.
   4. Keep the top-2,000 proteins by degree (as in the dissertation) and drop isolates.
   5. Compute degree, betweenness, closeness, eigenvector, clustering + Louvain communities.
@@ -134,10 +134,10 @@ def main():
         G = nx.Graph()
         G.add_nodes_from(df["Entry"])  # insertion order = file order, so degree ties break as in ppi_4.py
         G.add_edges_from(zip(pairs["Protein A"][keep], pairs["Protein B"][keep]))
-        source = "Protein–protein interactions from PPI_1.csv (BioGRID · IntAct · HPRD), proteins annotated in UniProt"
+        source = "Protein-protein interactions from PPI_1.csv (BioGRID · IntAct · HPRD), proteins annotated in UniProt"
     elif args.ppi:
         G = build_ppi_network(args.ppi, set(h["Entry"]))
-        source = f"Protein–protein interactions from {args.ppi.name} (score > 0.7)"
+        source = f"Protein-protein interactions from {args.ppi.name} (score > 0.7)"
     else:
         G = build_go_network(h)
         source = "GO functional-association network (proteins sharing ≥2 specific GO biological-process terms)"
@@ -154,7 +154,7 @@ def main():
         dg = [d for _, d in SS.degree()]
         sub_rows.append({"Subgraph": f"Top {N}", "Nodes": SS.number_of_nodes(), "Edges": SS.number_of_edges(),
                          "Average degree": round(2 * SS.number_of_edges() / SS.number_of_nodes(), 2),
-                         "Degree range": f"{min(dg)} – {max(dg)}",
+                         "Degree range": f"{min(dg)} to {max(dg)}",
                          "Cancer (keyword rule)": int(sum(lab_all[n] for n in SS)),
                          "Cancer ('cancer' text match)": int(sum(text_all[n] for n in SS)),
                          "Density": round(nx.density(SS), 4)})

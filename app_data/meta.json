@@ -1,5 +1,5 @@
 {
-  "network_source": "Protein\u2013protein interactions from PPI_1.csv (BioGRID \u00b7 IntAct \u00b7 HPRD), proteins annotated in UniProt",
+  "network_source": "Protein-protein interactions from PPI_1.csv (BioGRID \u00b7 IntAct \u00b7 HPRD), proteins annotated in UniProt",
   "uniprot_rows": 228789,
   "human_proteins": 18599,
   "human_cancer_share": 0.3087,

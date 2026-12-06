@@ -3,7 +3,7 @@ Corrected version of the dissertation pipeline (same 100k-interaction network, s
 fixing three issues found when reproducing Table 1:
   1. Centrality features are actually computed and stored (ppi_1.py never stored them -> all 0).
   2. Only proteins that have a UniProt annotation are classified. Unannotated proteins can never
-     match a cancer keyword, so in the original run "Protein_Length == 0" meant "always normal" —
+     match a cancer keyword, so in the original run "Protein_Length == 0" meant "always normal" -
      a label shortcut, not biology.
   3. Cancer-neighbour ratio uses TRAINING labels only (the original used every label, incl. test).
   Also: DNA_Binding now reads UniProt's 'DNA_BIND' annotation (the original compared to 'Yes').
