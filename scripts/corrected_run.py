@@ -108,6 +108,8 @@ for name, m in models.items():
     step = max(1, len(fpr) // 300)
     curves[name] = {"fpr": fpr[::step].round(4).tolist() + [1.0], "tpr": tpr[::step].round(4).tolist() + [1.0]}
     cms[name] = confusion_matrix(yte, yp).tolist()
+pd.Series(models["Random Forest"].feature_importances_, index=FEATS, name="importance").round(5) \
+    .to_csv(out_dir / "rf_importance.csv")
 res = pd.DataFrame(rows)
 print(res.round(4).to_string(index=False))
 res.round(4).to_csv(out_dir / "results.csv", index=False)

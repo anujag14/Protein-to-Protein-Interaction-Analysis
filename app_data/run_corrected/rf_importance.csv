@@ -1,0 +1,10 @@
+,importance
+Degree_Centrality,0.06377
+Betweenness_Centrality,0.15581
+Closeness_Centrality,0.18754
+Eigenvector_Centrality,0.1985
+Clustering_Coefficient,0.04834
+Degree,0.06236
+Protein_Length,0.20896
+DNA_Binding,0.01051
+Cancer_Neighbor_Ratio,0.0642

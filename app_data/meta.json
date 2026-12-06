@@ -1,13 +1,13 @@
 {
-  "network_source": "Protein\u2013protein interactions from PPI_1.csv (BioGRID \u00b7 IntAct \u00b7 HPRD), human, score > 0.7",
+  "network_source": "Protein\u2013protein interactions from PPI_1.csv (BioGRID \u00b7 IntAct \u00b7 HPRD), proteins annotated in UniProt",
   "uniprot_rows": 228789,
   "human_proteins": 18599,
   "human_cancer_share": 0.3087,
-  "full_nodes": 8290,
-  "full_edges": 182387,
+  "full_nodes": 228789,
+  "full_edges": 205629,
   "sub_nodes": 2000,
-  "sub_edges": 90034,
+  "sub_edges": 96732,
   "communities": 6,
-  "modularity": 0.274,
-  "density": 0.04504
+  "modularity": 0.2624,
+  "density": 0.04839
 }

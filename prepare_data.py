@@ -4,7 +4,7 @@ prepare_data.py — builds the small, pre-computed files the Streamlit app loads
 Run once locally (takes ~1–3 minutes), then commit the `app_data/` folder:
 
     python prepare_data.py                       # GO functional-association network (default)
-    python prepare_data.py --ppi data/PPI_human_score07.csv.gz   # real PPI edges (used for the deployed app)
+    python prepare_data.py --pairs data/PPI_all_pairs.csv.gz     # dissertation top-2000 network (used by the app)
 
 Why pre-compute? protein.xlsx is ~229k rows across many organisms. Parsing it and
 computing betweenness / closeness / eigenvector centrality on Streamlit Community
@@ -111,6 +111,9 @@ def build_ppi_network(path: Path, entries: set) -> nx.Graph:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ppi", type=Path, default=None, help="optional PPI.xlsx / .csv with Protein A / Protein B")
+    ap.add_argument("--pairs", type=Path, default=None,
+                    help="all PPI pairs (Protein A, Protein B); builds the dissertation/README network: every "
+                         "interaction whose two proteins are in protein.xlsx, no score filter (ppi_4.py)")
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
 
@@ -121,7 +124,18 @@ def main():
     h["is_cancer"] = h.apply(label, axis=1)
     print(f"  {n_all:,} UniProt rows → {len(h):,} human proteins, {h.is_cancer.mean():.1%} cancer-labelled")
 
-    if args.ppi:
+    nd = h
+    if args.pairs:
+        df["is_cancer"] = df.apply(label, axis=1)
+        nd = df  # every annotated protein can be a node, as in ppi_4.py
+        pairs = pd.read_csv(args.pairs)
+        ids = set(df["Entry"])
+        keep = pairs["Protein A"].isin(ids) & pairs["Protein B"].isin(ids)
+        G = nx.Graph()
+        G.add_nodes_from(df["Entry"])  # insertion order = file order, so degree ties break as in ppi_4.py
+        G.add_edges_from(zip(pairs["Protein A"][keep], pairs["Protein B"][keep]))
+        source = "Protein–protein interactions from PPI_1.csv (BioGRID · IntAct · HPRD), proteins annotated in UniProt"
+    elif args.ppi:
         G = build_ppi_network(args.ppi, set(h["Entry"]))
         source = f"Protein–protein interactions from {args.ppi.name} (score > 0.7)"
     else:
@@ -129,6 +143,22 @@ def main():
         source = "GO functional-association network (proteins sharing ≥2 specific GO biological-process terms)"
     print(f"  full network: {G.number_of_nodes():,} nodes, {G.number_of_edges():,} edges")
     full_nodes, full_edges = G.number_of_nodes(), G.number_of_edges()
+    ranked = [n for n, _ in sorted(G.degree(), key=lambda x: x[1], reverse=True)]
+    lab_all = dict(zip(nd["Entry"], nd["is_cancer"]))
+    _t = nd.drop(columns="is_cancer").astype(object).fillna("nan").astype(str).agg(" ".join, axis=1).str.lower()
+    text_all = dict(zip(nd["Entry"], _t.str.contains("cancer").astype(int)))
+    sub_rows = []
+    for N in [100, 200, 500, 1000, 2000, 5000]:
+        SS = G.subgraph(ranked[:N]).copy()
+        SS.remove_nodes_from(list(nx.isolates(SS)))
+        dg = [d for _, d in SS.degree()]
+        sub_rows.append({"Subgraph": f"Top {N}", "Nodes": SS.number_of_nodes(), "Edges": SS.number_of_edges(),
+                         "Average degree": round(2 * SS.number_of_edges() / SS.number_of_nodes(), 2),
+                         "Degree range": f"{min(dg)} – {max(dg)}",
+                         "Cancer (keyword rule)": int(sum(lab_all[n] for n in SS)),
+                         "Cancer ('cancer' text match)": int(sum(text_all[n] for n in SS)),
+                         "Density": round(nx.density(SS), 4)})
+    pd.DataFrame(sub_rows).to_csv(OUT / "subgraphs.csv", index=False)
 
     top = [n for n, _ in sorted(G.degree(), key=lambda x: x[1], reverse=True)[:TOP_N]]
     S = G.subgraph(top).copy()
@@ -148,8 +178,13 @@ def main():
     comm_of = {n: i for i, c in enumerate(sorted(comms, key=len, reverse=True)) for n in c}
     print("Computing layout …")
     pos = nx.spring_layout(S, seed=42, k=1.5 / np.sqrt(S.number_of_nodes()), iterations=60)
+    order = [n for n, _ in sorted(S.degree(), key=lambda x: x[1], reverse=True)]
+    pos_n = {}
+    for N in [100, 200, 500, 1000]:
+        sub = S.subgraph(order[:N])
+        pos_n[N] = nx.spring_layout(sub, seed=42, k=1.5 / np.sqrt(N), iterations=100)
 
-    info = h.set_index("Entry")
+    info = nd.drop_duplicates("Entry", keep="last").set_index("Entry")
     rows = []
     for n in S.nodes():
         r = info.loc[n]
@@ -172,6 +207,11 @@ def main():
             "Binding_Sites": str(r["Binding site"]).count("BINDING") if isinstance(r["Binding site"], str) else 0,
             "Pathway": pw[:120],
             "x": pos[n][0], "y": pos[n][1],
+            **{f"{a}{N}": (pos_n[N][n][i] if n in pos_n[N] else np.nan)
+               for N in pos_n for i, a in enumerate("xy")},
+            "Cancer_Text_Match": int(text_all.get(n, 0)) if args.pairs else int(r["is_cancer"]),
+            "Organism": re.sub(r"\s*\(.*", "", str(r["Organism"])),
+            "Full_Name": str(r["Protein names"])[:140],
         })
     nodes = pd.DataFrame(rows)
     nodes.round(6).to_csv(OUT / "nodes.csv", index=False)

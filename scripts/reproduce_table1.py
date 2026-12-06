@@ -116,6 +116,8 @@ for name, m in models.items():
     print(f"{name:20s} acc {rows[-1]['Accuracy']:.4f} F1 {rows[-1]['F1-score']:.4f} "
           f"AUC {rows[-1]['ROC-AUC']:.4f}  cm {cms[name]}  ({time.time()-t:.0f}s)")
 
+pd.Series(models["Random Forest"].feature_importances_, index=FEATS, name="importance").round(5) \
+    .to_csv(out_dir / "rf_importance.csv")
 res = pd.DataFrame(rows)
 res.round(4).to_csv(out_dir / "results.csv", index=False)
 (out_dir / "curves.json").write_text(json.dumps({"roc": curves, "cm": cms}))
