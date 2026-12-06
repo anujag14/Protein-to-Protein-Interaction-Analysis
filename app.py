@@ -67,6 +67,16 @@ html, body, [class*="css"] {{ font-family: 'Inter', sans-serif; }}
 .kpi.red {{ border-top-color:{ACCENT}; }}
 .section {{ font-size:1.25rem; font-weight:800; color:{NAVY}; margin:1.2rem 0 .3rem;
   border-left:5px solid {ACCENT}; padding-left:.6rem; }}
+.rq {{ background:#FFFFFF; border:1px solid #E1E7EF; border-left:6px solid {ACCENT}; border-radius:14px;
+  padding:1.2rem 1.4rem; box-shadow:0 2px 12px rgba(11,31,58,.06); color:#1B2A41; }}
+.rq-main {{ font-size:1.12rem; font-weight:600; line-height:1.55; color:{NAVY}; margin-bottom:1rem; }}
+.rq-grid {{ display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:.75rem; }}
+.rq-item {{ background:#F4F7FB; border-radius:10px; padding:.75rem .9rem; font-size:.93rem; line-height:1.5;
+  color:#1B2A41; }}
+.rq-tag {{ display:block; font-size:.74rem; font-weight:800; letter-spacing:.05em; text-transform:uppercase;
+  color:{ACCENT}; margin-bottom:.25rem; }}
+.rq-foot {{ margin-top:1rem; font-size:.88rem; line-height:1.55; color:#33445A; border-top:1px solid #E1E7EF;
+  padding-top:.75rem; }}
 .note {{ background:#F4F7FB; border-left:4px solid {NAVY2}; padding:.7rem 1rem; border-radius:8px;
   font-size:.9rem; color:#33445A; }}
 .logos {{ margin:.9rem 0 .2rem; }} .logos span {{ display:inline-block; color:#fff; font-weight:700; font-size:.74rem;
@@ -223,8 +233,35 @@ tabs = st.tabs(["📌 Overview", "🕸️ Network Explorer", "📊 Topology Anal
 # ─────────────────────────────── Overview ───────────────────────────────
 with tabs[0]:
     st.markdown('<div class="section">Research question</div>', unsafe_allow_html=True)
-    st.markdown("> *Can a protein's network position (its degree, centrality and community membership) "
-                "predict its association with cancer?*")
+    st.markdown(f"""
+<div class="rq">
+  <div class="rq-main">
+    Within the human protein-protein interaction network, do cancer-associated proteins occupy measurably
+    different positions from other proteins, and can those positions (degree, betweenness, closeness and
+    eigenvector centrality, clustering coefficient and community membership) be used by machine-learning
+    models to identify which proteins are associated with cancer?
+  </div>
+  <div class="rq-grid">
+    <div class="rq-item"><span class="rq-tag">RQ1 · Topology</span>
+      Do cancer-associated proteins differ from other proteins in degree, centrality and clustering, and are
+      they over-represented among the most connected hub proteins?</div>
+    <div class="rq-item"><span class="rq-tag">RQ2 · Prediction</span>
+      How well can Random Forest, SVM, Logistic Regression, Gradient Boosting and XGBoost classify cancer
+      association on a held-out test set, measured by ROC-AUC, precision, recall and F1?</div>
+    <div class="rq-item"><span class="rq-tag">RQ3 · Explanation</span>
+      Which features drive the predictions according to SHAP, and do they agree with network-medicine theory
+      that disease proteins cluster at hubs and bridges?</div>
+    <div class="rq-item"><span class="rq-tag">RQ4 · Validity</span>
+      How much of the predictive performance remains once annotation bias and label leakage are removed,
+      and what does that reveal about the true signal in network position?</div>
+  </div>
+  <div class="rq-foot"><b>Hypothesis (H1):</b> cancer-associated proteins have higher centrality than other
+    proteins, and centrality features improve classification over chance. <b>Null (H0):</b> network position
+    carries no information about cancer association.<br>
+    <b>Data:</b> {meta['full_edges']:,} human protein interactions (PPI_1.csv: BioGRID, IntAct, HPRD) and
+    {meta['uniprot_rows']:,} UniProt annotations; cancer labels from a keyword rule on pathway, Gene Ontology,
+    protein and gene names.</div>
+</div>""", unsafe_allow_html=True)
     st.markdown('<div class="section">Pipeline</div>', unsafe_allow_html=True)
     st.markdown('<div class="pipe"><div>UniProt annotations</div><span>➜</span><div>Cancer labelling (keywords)</div>'
                 '<span>➜</span><div>Network construction</div><span>➜</span><div>Top-2,000 subgraph</div>'
