@@ -28,13 +28,10 @@ from datetime import datetime
 import pandas as pd
 
 try:
-    from evidently.report import Report
     from evidently.metric_preset import DataDriftPreset, DataQualityPreset
-    from evidently.metrics import (
-        ColumnDriftMetric,
-        DatasetDriftMetric,
-        DatasetMissingValuesSummaryMetric,
-    )
+    from evidently.metrics import (ColumnDriftMetric, DatasetDriftMetric,
+                                   DatasetMissingValuesSummaryMetric)
+    from evidently.report import Report
 except ImportError:
     print("Evidently not installed. Run: pip install evidently")
     sys.exit(1)
@@ -115,17 +112,17 @@ def run_drift_report(
         if "DatasetDriftMetric" in metric_id:
             res = m.get("result", {})
             summary["dataset_drift_detected"] = res.get("dataset_drift", False)
-            summary["drifted_feature_count"]   = res.get("number_of_drifted_columns", 0)
-            summary["drift_fraction"]          = res.get("share_of_drifted_columns", 0.0)
+            summary["drifted_feature_count"] = res.get("number_of_drifted_columns", 0)
+            summary["drift_fraction"] = res.get("share_of_drifted_columns", 0.0)
 
         # Per-feature drift
         if "ColumnDriftMetric" in metric_id:
-            col  = m.get("result", {}).get("column_name", "?")
+            col = m.get("result", {}).get("column_name", "?")
             drift = m.get("result", {}).get("drift_detected", False)
             score = m.get("result", {}).get("drift_score", None)
             summary["per_feature"][col] = {
                 "drift_detected": drift,
-                "drift_score":    round(score, 4) if score is not None else None,
+                "drift_score": round(score, 4) if score is not None else None,
             }
 
     summary["alert"] = summary["drift_fraction"] > DRIFT_THRESHOLD
@@ -141,7 +138,9 @@ def print_summary(summary: dict):
     print(f"Timestamp     : {summary['timestamp']}")
     print(f"Reference rows: {summary['reference_rows']:,}")
     print(f"Current rows  : {summary['current_rows']:,}")
-    print(f"Dataset drift : {'⚠️  YES' if summary['dataset_drift_detected'] else '✅  NO'}")
+    print(
+        f"Dataset drift : {'⚠️  YES' if summary['dataset_drift_detected'] else '✅  NO'}"
+    )
     print(
         f"Drifted feats : {summary['drifted_feature_count']} / "
         f"{len(summary['features_checked'])} "
@@ -150,13 +149,17 @@ def print_summary(summary: dict):
     print()
     print("Per-feature results:")
     for feat, info in summary["per_feature"].items():
-        icon  = "⚠️ " if info["drift_detected"] else "  "
-        score = f"{info['drift_score']:.4f}" if info["drift_score"] is not None else "N/A"
+        icon = "⚠️ " if info["drift_detected"] else "  "
+        score = (
+            f"{info['drift_score']:.4f}" if info["drift_score"] is not None else "N/A"
+        )
         print(f"  {icon} {feat:<30} drift_score={score}")
     print()
     if summary["alert"]:
-        print(f"🚨  ALERT: drift fraction {summary['drift_fraction']:.0%} exceeds "
-              f"threshold {DRIFT_THRESHOLD:.0%}. Consider retraining.")
+        print(
+            f"🚨  ALERT: drift fraction {summary['drift_fraction']:.0%} exceeds "
+            f"threshold {DRIFT_THRESHOLD:.0%}. Consider retraining."
+        )
     else:
         print(f"✅  No significant drift detected (threshold: {DRIFT_THRESHOLD:.0%}).")
     print("=" * 60 + "\n")
@@ -167,24 +170,27 @@ def main():
         description="Evidently drift monitoring for Cancer Protein classifier"
     )
     parser.add_argument(
-        "--reference", required=True,
-        help="Path to reference (training) feature CSV/Parquet"
+        "--reference",
+        required=True,
+        help="Path to reference (training) feature CSV/Parquet",
     )
     parser.add_argument(
-        "--current", required=True,
-        help="Path to new prediction batch CSV/Parquet"
+        "--current", required=True, help="Path to new prediction batch CSV/Parquet"
     )
     parser.add_argument(
-        "--output", default="reports/drift_report.html",
-        help="Where to save the HTML report (default: reports/drift_report.html)"
+        "--output",
+        default="reports/drift_report.html",
+        help="Where to save the HTML report (default: reports/drift_report.html)",
     )
     parser.add_argument(
-        "--json-out", default=None,
-        help="Optional: also save summary as JSON to this path"
+        "--json-out",
+        default=None,
+        help="Optional: also save summary as JSON to this path",
     )
     parser.add_argument(
-        "--fail-on-drift", action="store_true",
-        help="Exit with code 1 if significant drift detected (useful in CI)"
+        "--fail-on-drift",
+        action="store_true",
+        help="Exit with code 1 if significant drift detected (useful in CI)",
     )
     args = parser.parse_args()
 
