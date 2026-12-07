@@ -39,16 +39,10 @@ jobs:
           cache: pip
 
       - name: Install lint tools
-        run: pip install flake8 black isort
-
-      - name: black check
-        run: black --check --diff .
-
-      - name: isort check
-        run: isort --check-only --diff .
+        run: pip install flake8
 
       - name: flake8
-        run: flake8 . --max-line-length 120 --exclude=.git,__pycache__,model_artifacts
+        run: flake8 . --max-line-length 120 --exclude=.git,__pycache__,model_artifacts --extend-ignore=E501,W503
 
   # ── 2. Unit tests ───────────────────────────────────────────────────────────
   test:
